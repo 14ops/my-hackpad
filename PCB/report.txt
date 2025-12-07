@@ -1,0 +1,119 @@
+Info: Processing symbol 'D1:LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm'.
+Info: Processing symbol 'D2:LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm'.
+Info: Processing symbol 'SW3:Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB'.
+Info: Processing symbol 'SW1:Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB'.
+Info: Processing symbol 'SW2:Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB'.
+Info: Processing symbol 'SW4:Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB'.
+Info: Processing symbol 'U1:opl:XIAO-RP2040-DIP'.
+Changed D1 value from LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm to SK6812MINI.
+Updated D1 symbol association from  to /326bca4f-5db2-4cac-b313-a4a337e03ce3.
+Updated D1 fields.
+Updated D1 sheetname to 'Root'.
+Updated D1 sheetfile to 'first.kicad_sch'.
+Updated D1 footprint filters to 'LED*SK6812MINI*PLCC*3.5x3.5mm*P1.75mm*'.
+Add net Net-(D1-DOUT).
+Connected D1 pin 1 to Net-(D1-DOUT).
+Add net +5V.
+Connected D1 pin 4 to +5V.
+Add net GND.
+Connected D1 pin 2 to GND.
+Add net Net-(D1-DIN).
+Connected D1 pin 3 to Net-(D1-DIN).
+Added D2 (footprint 'LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm').
+Changed REF** reference designator to D2.
+Changed D2 value from LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm to SK6812MINI.
+Updated D2 symbol association from  to /3f736cd8-950c-4fc8-b993-2ddb30d8ecdc.
+Updated D2 fields.
+Updated D2 sheetname to 'Root'.
+Updated D2 sheetfile to 'first.kicad_sch'.
+Updated D2 footprint filters to 'LED*SK6812MINI*PLCC*3.5x3.5mm*P1.75mm*'.
+Connected D2 pin 3 to Net-(D1-DOUT).
+Connected D2 pin 2 to GND.
+Add net unconnected-(D2-DOUT-Pad1).
+Connected D2 pin 1 to unconnected-(D2-DOUT-Pad1).
+Connected D2 pin 4 to +5V.
+Added SW1 (footprint 'Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB').
+Changed REF** reference designator to SW1.
+Changed SW1 value from SW_Cherry_MX_1.00u_PCB to SW_Push.
+Updated SW1 symbol association from  to /1a5717e3-e4d6-4ff1-83bc-74757882b2e9.
+Updated SW1 fields.
+Updated SW1 sheetname to 'Root'.
+Updated SW1 sheetfile to 'first.kicad_sch'.
+Add net Net-(U1-GPIO1/RX).
+Connected SW1 pin 1 to Net-(U1-GPIO1/RX).
+Connected SW1 pin 2 to GND.
+Added SW2 (footprint 'Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB').
+Changed REF** reference designator to SW2.
+Changed SW2 value from SW_Cherry_MX_1.00u_PCB to SW_Push.
+Updated SW2 symbol association from  to /20dfece7-d193-426f-b252-9b6d58b3c46d.
+Updated SW2 fields.
+Updated SW2 sheetname to 'Root'.
+Updated SW2 sheetfile to 'first.kicad_sch'.
+Add net Net-(U1-GPIO2/SCK).
+Connected SW2 pin 1 to Net-(U1-GPIO2/SCK).
+Connected SW2 pin 2 to GND.
+Added SW3 (footprint 'Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB').
+Changed REF** reference designator to SW3.
+Changed SW3 value from SW_Cherry_MX_1.00u_PCB to SW_Push.
+Updated SW3 symbol association from  to /b4fd896d-4b7c-40ff-853d-407e295bda27.
+Updated SW3 fields.
+Updated SW3 sheetname to 'Root'.
+Updated SW3 sheetfile to 'first.kicad_sch'.
+Connected SW3 pin 2 to GND.
+Add net Net-(U1-GPIO4/MISO).
+Connected SW3 pin 1 to Net-(U1-GPIO4/MISO).
+Added D1 (footprint 'LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm').
+Added SW4 (footprint 'Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB').
+Changed REF** reference designator to SW4.
+Changed SW4 value from SW_Cherry_MX_1.00u_PCB to SW_Push.
+Updated SW4 symbol association from  to /591dd5ec-7ae4-457f-b86d-843e5ba8cc51.
+Updated SW4 fields.
+Updated SW4 sheetname to 'Root'.
+Updated SW4 sheetfile to 'first.kicad_sch'.
+Add net Net-(U1-GPIO3/MOSI).
+Connected SW4 pin 1 to Net-(U1-GPIO3/MOSI).
+Connected SW4 pin 2 to GND.
+Changed REF** reference designator to D1.
+Added U1 (footprint 'opl:XIAO-RP2040-DIP').
+Changed REF** reference designator to U1.
+Updated U1 symbol association from  to /5734a7c8-faa1-4687-959d-7e8f446f2112.
+Updated U1 sheetname to 'Root'.
+Updated U1 sheetfile to 'first.kicad_sch'.
+Connected U1 pin 9 to Net-(U1-GPIO2/SCK).
+Connected U1 pin 14 to +5V.
+Connected U1 pin 14 to +5V.
+Add net unconnected-(U1-GPIO0/TX-Pad7).
+Connected U1 pin 7 to unconnected-(U1-GPIO0/TX-Pad7).
+Add net unconnected-(U1-GPIO26/ADC0/A0-Pad1).
+Connected U1 pin 1 to unconnected-(U1-GPIO26/ADC0/A0-Pad1).
+Add net unconnected-(U1-GPIO27/ADC1/A1-Pad2).
+Connected U1 pin 2 to unconnected-(U1-GPIO27/ADC1/A1-Pad2).
+Add net unconnected-(U1-GPIO7/SCL-Pad6).
+Connected U1 pin 6 to unconnected-(U1-GPIO7/SCL-Pad6).
+Add net unconnected-(U1-3V3-Pad12).
+Connected U1 pin 12 to unconnected-(U1-3V3-Pad12).
+Connected U1 pin 10 to Net-(U1-GPIO4/MISO).
+Add net unconnected-(U1-GPIO28/ADC2/A2-Pad3).
+Connected U1 pin 3 to unconnected-(U1-GPIO28/ADC2/A2-Pad3).
+Add net unconnected-(U1-GPIO29/ADC3/A3-Pad4).
+Connected U1 pin 4 to unconnected-(U1-GPIO29/ADC3/A3-Pad4).
+Connected U1 pin 4 to unconnected-(U1-GPIO29/ADC3/A3-Pad4).
+Connected U1 pin 7 to unconnected-(U1-GPIO0/TX-Pad7).
+Connected U1 pin 6 to unconnected-(U1-GPIO7/SCL-Pad6).
+Connected U1 pin 11 to Net-(U1-GPIO3/MOSI).
+Connected U1 pin 10 to Net-(U1-GPIO4/MISO).
+Connected U1 pin 8 to Net-(U1-GPIO1/RX).
+Connected U1 pin 9 to Net-(U1-GPIO2/SCK).
+Connected U1 pin 5 to Net-(D1-DIN).
+Connected U1 pin 8 to Net-(U1-GPIO1/RX).
+Connected U1 pin 3 to unconnected-(U1-GPIO28/ADC2/A2-Pad3).
+Connected U1 pin 11 to Net-(U1-GPIO3/MOSI).
+Connected U1 pin 13 to GND.
+Connected U1 pin 13 to GND.
+Connected U1 pin 1 to unconnected-(U1-GPIO26/ADC0/A0-Pad1).
+Connected U1 pin 12 to unconnected-(U1-3V3-Pad12).
+Connected U1 pin 5 to Net-(D1-DIN).
+Connected U1 pin 2 to unconnected-(U1-GPIO27/ADC1/A1-Pad2).
+
+
+Info: Total warnings: 0, errors: 0.
